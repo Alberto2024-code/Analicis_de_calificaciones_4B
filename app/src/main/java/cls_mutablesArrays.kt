@@ -5,7 +5,7 @@ class cls_mutablesArrays {
     var Calificaciones=mutableListOf<Float>()
     var productos=mutableListOf<cls_producto>()
 
-    fun Captura(){
+  /*  fun Captura(){
         println("Ejemplo de una data class")
         productos.add(cls_producto("Galletas",20.00F))
         println("Captura las Calificaciones...")
@@ -17,6 +17,8 @@ class cls_mutablesArrays {
             //Calificaciones.add(readln().toFloat())
         }
     }
+
+   */
     fun Imprimir(){
         println("Las calificaciones capturadas son...")
         for (i in 1 .. Calificaciones.size){

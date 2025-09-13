@@ -25,7 +25,7 @@ fun main() {
     val objeto = cls_mutablesArrays();
     val analisis = AnalizadorCalificaciones();
     // val tiangulo = tda_Triangulo2(5F, 4F, 5F);
-    objeto.Captura();
+    analisis.Captura();
     objeto.Imprimir();
     // println("El area del triangulo es : ${tiangulo.area()}");
     println("el promedio es : ${analisis.calcularPromedio()} ");

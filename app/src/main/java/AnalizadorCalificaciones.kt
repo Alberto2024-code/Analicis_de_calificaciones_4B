@@ -54,6 +54,7 @@ class AnalizadorCalificaciones
         }
         fun obtenerCalificacionMinimas(): Float
         {
+
            var  minimos=  calificaciones[0]
 
            for(cal in calificaciones){
